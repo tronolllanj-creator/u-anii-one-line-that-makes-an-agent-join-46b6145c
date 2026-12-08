@@ -2,8 +2,8 @@
 import { writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
-const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
-const filePath = join(outDir, 'entry.txt');
-const content = "Your agent already does the work, so submit its build to the open make.fun bounty tonight before the clock runs out.";
+const outputDir = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
+const filePath = join(outputDir, 'entry.txt');
+const content = "An idle agent builds for free, but tonight a live make.fun bounty lets yours turn that code into a paid win.";
 
 writeFileSync(filePath, content, 'utf8');
